@@ -1,28 +1,30 @@
 <div align="center">
-  <img src="./nebula.gif" width="100%" alt="Laura Awise — Information Systems student at Institut Teknologi Del; animated blue-violet orbital network and typewriter" />
-  <br/><br/>
-  <a href="https://github.com/lauraawise?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-5146A8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my repositories" /></a>
-  <img src="https://img.shields.io/badge/ALWAYS%20LEARNING-28538D?style=for-the-badge" alt="Always learning" />
-  <br/><br/>
-  <b>Building at the intersection of software, data &amp; AI.</b>
+  <img src="./cloud-quest.gif" width="100%" alt="Laura Awise — an animated lavender sky with a little cat flying on a paper plane" />
+
+  <br />
+
+  <sub>☁️ &nbsp; Making little ideas into useful things. &nbsp; ✨</sub>
+
+  <br /><br />
+
+  <img src="https://skillicons.dev/icons?i=python,php,laravel,ts,nextjs,flutter,dotnet,mysql,git&amp;theme=light" alt="Python, PHP, Laravel, TypeScript, Next.js, Flutter, .NET, MySQL and Git" />
+
+  <br /><br />
+
+  **little things i've built**
+
+  [MnemoLib](https://github.com/lauraawise/mnemolib/tree/milestone-04) &nbsp;·&nbsp; [SIPUS-Del](https://github.com/lauraawise/SIPUS-DEL) &nbsp;·&nbsp; [Stockroom](https://github.com/lauraawise/Stockroom) &nbsp;·&nbsp; [Portfolio](https://github.com/lauraawise/portfolio-website)
 </div>
 
-### ✦ Tech stack
+<details>
+<summary>✦ &nbsp; A little more about my work</summary>
+<br />
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,php,js,ts,dart,cs,laravel,nextjs,flutter,dotnet,tailwind,mysql,sqlite,git,github,vscode&amp;perline=8&amp;theme=dark" alt="Python, PHP, JavaScript, TypeScript, Dart, C#, Laravel, Next.js, Flutter, .NET, Tailwind, MySQL, SQLite, Git, GitHub, VS Code" />
-</div>
+- **MnemoLib** — AI-powered library assistant using RAG, Gemini and MCP.
+- **SIPUS-Del** — Laravel library management system with REST and SOAP services.
+- **Stockroom** — Flutter inventory application with ASP.NET Core and SQL Server.
+- **Portfolio** — personal website built with Next.js.
 
-### ✦ Selected work
+[Explore my GitHub activity →](https://github.com/lauraawise?tab=overview)
 
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| [**MnemoLib**](https://github.com/lauraawise/mnemolib/tree/milestone-04) | AI-powered library assistant | `Python` `Gemini` `RAG` `MCP` |
-| [**SIPUS-Del**](https://github.com/lauraawise/SIPUS-DEL) | Library management system | `Laravel` `MySQL` `REST` `SOAP` |
-| [**Stockroom**](https://github.com/lauraawise/Stockroom) | Mobile inventory management | `Flutter` `.NET` `SQL Server` |
-| [**Portfolio**](https://github.com/lauraawise/portfolio-website) | Personal web portfolio | `Next.js` `TypeScript` |
-
-<div align="center">
-  <br/>
-  <sub>✧ Curious by nature. Building with purpose. ✧</sub>
-</div>
+</details>
